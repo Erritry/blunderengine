@@ -15,4 +15,4 @@ Bd6 23. Ra4 Ra1 24. Ra2 a4 25. Ra3 Ra2 26. Rb3 Ra3 27. Rb4 Rb3 28. Rxa4 Nb4 29.
 Ra2 Na6 30. Ra3 Nc7 31. Ra2 Ba6 32. Ra3 Na2 33. Rxa6 Nc3 34. Ra2 Ra3 35. Ra1 Ra2
 36. Be7 Rd8 37. e3 Na6 38. Ke1 Ra3 39. Ne2 Ra2 40. Na3 Nb1 *
 
-<img width="393" height="371" alt="изображение" src="https://github.com/user-attachments/assets/35892420-c96b-46f6-a1e8-10d40fdc34dc" />
+<img width="385" height="371" alt="изображение" src="https://github.com/user-attachments/assets/35892420-c96b-46f6-a1e8-10d40fdc34dc" />
