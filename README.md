@@ -3,10 +3,11 @@ A chess engine that is fundamentally incapable of delivering checkmate
 You can build engine or use precompiled one
 
 How to build:
-  Install dependencies:
+  
+  1. Install dependencies:
     Python 3.11+
     pip install chess pyinstaller
-  Build with:
+  2. Build with:
     pyinstaller --onefile --console --hidden-import chess --name blunder_uci blunder_uci.py
 
 Will work on every chess GUI (UCI compatible)
